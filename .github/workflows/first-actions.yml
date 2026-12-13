@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     strategy:
       matrix:
@@ -26,4 +26,5 @@ jobs:
 
       - name: Run tests
         run: |
-          python -m pytest
+          cd src
+          python -m pytest addition.py
